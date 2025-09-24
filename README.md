@@ -1,0 +1,1 @@
+Projeto simples com exemplos de implementação de serviços RESTful usando Servlets.
